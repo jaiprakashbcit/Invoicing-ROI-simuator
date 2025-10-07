@@ -1,0 +1,27 @@
+1.Purpose:
+
+Create a lightweight ROI calculator that helps users visualize cost savings and payback when switching from manual to automated invoicing. The calculator should take basic business metrics as input and produce clear, favorable results that demonstrate automation’s advantage.
+
+2.Objectives:
+
+To help organizations quantify the financial impact of invoice automation.
+To provide a simple, interactive ROI calculator accessible through a web browser.
+To enable saving and comparing different simulation scenarios.
+To generate downloadable reports for internal presentations or decision-making.
+To build the solution quickly and deploy it on cloud platforms for immediate use.
+
+3.Tech Stack:
+
+Frontend - React, CSS
+Backend - Express.js
+Database - MongoDB
+Hosting - Vercel and Render
+
+4.Features:
+
+User Input / Form – Enter invoices per month, manual & automated costs, setup & training cost.
+ROI Calculation – Compute monthly savings, annual savings, ROI %, and payback period.
+Results Display – Show summary cards with savings, ROI, and payback period.
+Visualization – Display charts comparing manual vs automated costs and ROI proportion.
+Optional Features – Save results, view history, or download reports.
+User Experience – Minimal, responsive UI with color-coded results and tooltips.
